@@ -1,10 +1,37 @@
 proxies:
 - cipher: aes-256-gcm
-  name: 306,378,519,537,538|CH-23.166.88.127-0236 | 38.55M...
+  name: 306,378,519,537,538|CH-23.166.88.127-0236 | 10.428...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.166.88.127
   type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '340,502,514,519,551,566|🇨🇭 瑞士 | CHE #2'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
+    short-id: 8b8dd8a1c0c468d3
+  server: 48.102.48.94
+  servername: ch.primarymaster.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '340,438,502,514,551|🇨🇱 智利 | CHL #1 #3'
+  network: tcp
+  port: 60702
+  reality-opts:
+    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
+    short-id: 1f2519bb96e5589c
+  server: 155.181.43.62
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  uuid: 4193ba00-4edd-4d44-a36d-def1ef0b5b47
 - cipher: aes-128-gcm
   name: '356,357|4 #4'
   password: shadowsocks
@@ -68,27 +95,21 @@ proxies:
   udp: true
   uuid: 7c317161-5cf8-4cbc-811a-d1297c41bb23
   xudp: true
-- name: '378,536,537|CH-152.67.71.149-3414 #1'
+- name: '378,536,537|CH-152.67.71.149-3466 #1'
   password: 8a03bc28-2a33-42c4-be59-30464dbb9954
   port: 18818
   server: ch12.yukiss.eu.org
   skip-cert-verify: false
   type: trojan
 - cipher: aes-128-cfb
-  name: '378,537|🇨CH-156.146.62.160-4985 #1'
+  name: '378,537|🇨CH-156.146.62.160-5037 #1'
   password: shadowsocks
   port: 443
   server: 156.146.62.160
   type: ss
-- name: '378,436,536,537|CH-208.69.78.33-5774 #1'
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 208.69.78.33
-  skip-cert-verify: false
-  type: trojan
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '438|🇨🇭CH_1|2.5MB/s | 福利姬: https://...'
+  name: '438|🇨🇭CH_1|3.7MB/s | 更多节点: https:/...'
   network: tcp
   port: 52014
   reality-opts:
@@ -99,6 +120,15 @@ proxies:
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: '438|🇨🇭CH_2|1.8MB/s | 更多节点: https:/...'
+  network: tcp
+  port: '42831'
+  server: 179.43.140.24
+  tls: false
+  type: vmess
+  uuid: a925a98c-ad7a-40c6-9fdf-130a1de69416
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '453,456|🇨🇭CH瑞士丨yoyapai.com #2'
@@ -279,37 +309,7 @@ proxies:
   uuid: b6606cb0-e15d-4813-94af-985028c4b9f3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '519,566|🇨🇭 瑞士 | CHE #1'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
-    short-id: 8b8dd8a1c0c468d3
-  server: 48.102.48.94
-  servername: ch.primarymaster.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
-- client-fingerprint: chrome
-  name: '523,524|🇨🇭_瑞士 (6) #1'
-  network: ws
-  port: 443
-  server: 179.237.87.154
-  servername: xzf.wzs.cs.do
-  skip-cert-verify: false
-  sni: xzf.wzs.cs.do
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
-  ws-opts:
-    headers:
-      Host: xzf.wzs.cs.do
-    path: /
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '523,524|🇨🇭_瑞士 (2) #1'
+  name: '523,524|🇨🇭_瑞士 #1'
   port: 443
   reality-opts:
     public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
@@ -322,45 +322,11 @@ proxies:
   type: vless
   udp: true
   uuid: 3950b45e-740d-4dca-ac95-505ec8534592
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '523,524|🇨🇭_瑞士 (4) #1'
+- name: 536|🇨🇭CH-208.69.78.33-5774
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
-  reality-opts:
-    public-key: EfgXW2AT1bf72cEjUQKSsmozLernywJjNf0V22ywJ00
-    short-id: c7ea1fdea549eb75
-  server: vpn-770e.ch1.wcloud.pw
-  servername: vpn-770e.ch1.wcloud.pw
-  skip-cert-verify: false
-  sni: vpn-770e.ch1.wcloud.pw
-  tls: true
-  type: vless
-  udp: true
-  uuid: 012c68c0-8f80-4f42-a6c3-1c30b775c2c1
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '523,524|🇨🇭_瑞士 (5) #1'
-  port: 443
-  reality-opts:
-    public-key: kAfKLqqj_z-eC7IuDGnXxwnWTtYoGlgOEjuC7efcCnA
-    short-id: 72e12fcf01e0bd79
-  server: 94.26.35.79
-  servername: da5d47t.ch5.h1clayd.click
-  skip-cert-verify: false
-  sni: da5d47t.ch5.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- cipher: chacha20-ietf-poly1305
-  name: '523,524|🇨🇭_瑞士 (3) #1'
-  password: ncIkubmoDGslAA
-  port: 443
-  server: 208.69.78.133
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
+  server: 208.69.78.33
+  type: trojan
 - name: 636|🇨🇭 瑞士 003
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   port: 443
