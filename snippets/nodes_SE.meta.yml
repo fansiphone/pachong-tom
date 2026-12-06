@@ -7,8 +7,8 @@ proxies:
   type: ss
 - alpn:
   - h2
-  client-fingerprint: ios
-  name: '306,340,502,514,519,551|🇬🇧 英国 | GBR #5'
+  name: '306,340,494,519|🇬🇧 英国 | GBR #3'
+  network: tcp
   password: 5GLNLmNZFM
   port: 2095
   server: 159.194.246.98
@@ -18,8 +18,7 @@ proxies:
   udp: true
 - alpn:
   - h2
-  client-fingerprint: ios
-  name: '306,340,502,514,519,551|🇳🇱 荷兰 | NLD 4 #3'
+  name: '306,340,519|🇳🇱 荷兰 | NLD 4 #1'
   password: 5GLNLmNZFM
   port: 2053
   server: 159.194.246.98
@@ -27,10 +26,24 @@ proxies:
   sni: 159.194.246.98
   type: trojan
   udp: true
+- name: '306,340,378,494,519,536,537|🇺RU-159.194.246.98-0561 #1'
+  password: 5GLNLmNZFM
+  port: 2095
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+- name: '306,340,378,519,536,537|🇷🇺RU-159.194.246.98-0563 #2'
+  password: 5GLNLmNZFM
+  port: 2053
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-  name: '340,502,514,519,551|🇸🇪[www.v2nodes.com] vless-SE-1... #8'
+  name: '340,494,502,508,509,514,519,551|🇸🇪[www.v2nodes.com] vless-SE-1... #8'
   network: grpc
   port: 48115
   server: 138.124.86.230
@@ -38,12 +51,16 @@ proxies:
   tls: true
   type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- name: '340,502,514,519,551|🇸🇪[www.v2nodes.com] vless-SE-1... #9'
+- name: '340,494,508,509,519|🇸🇪[www.v2nodes.com] vless-SE-1... #7'
   network: ws
   port: 14430
   server: 5.178.109.174
+  servername: 5.178.109.174
+  skip-cert-verify: false
+  tfo: false
   tls: false
   type: vless
+  udp: true
   uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
   ws-opts:
     headers:
@@ -51,7 +68,8 @@ proxies:
     path: /vless
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '340,502,514,519,551,717|SE【高速节点：https://vip.a3f.xyz】27 #1'
+  name: '340,453,456,472,473,474,494,502,514,551,717|SE【高速节点：https://vip.a3f.xyz】27
+    #1'
   network: tcp
   port: 443
   reality-opts:
@@ -61,25 +79,19 @@ proxies:
   servername: key-master-saver.com
   tls: false
   type: vless
-  udp: true
   uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
+  ws-opts:
+    headers:
+      Host: key-master-saver.com
+    path: '%2F'
 - client-fingerprint: firefox
-  name: '340,502,514,519,551|🇸🇪SE_1|1.8MB/s #1'
-  network: xhttp
+  name: 340|🇸🇪SE_1|1.2MB/s
   port: 443
-  reality-opts:
-    public-key: oiey7eCpp5k4UB5uW4oPhT48SCmi2Fe615DDYrxe1DQ
-    short-id: 8c2e0bea91576b8a
   server: 74bd2fx.se5.hopnode.icu
   servername: 74bd2fx.se5.hopnode.icu
   tls: true
   type: vless
-  udp: true
   uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  xhttp-opts:
-    host: 74bd2fx.se5.hopnode.icu
-    mode: auto
-    path: /4976cd8bf3f6
 - alterId: 0
   cipher: auto
   name: '362,363|🇸🇪 SE 057 |  20.8MB/s #1'
@@ -98,7 +110,7 @@ proxies:
   sni: trojan.burgerip.co.uk
   type: trojan
 - client-fingerprint: chrome
-  name: '378,519,523,524,537|🇸SE-89.22.233.52-0671 #1'
+  name: '378,523,524,537|🇸SE-89.22.233.52-0671 #1'
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -115,7 +127,7 @@ proxies:
     path: /images
 - alterId: 64
   cipher: auto
-  name: 378,508,509,536,537,636|🇸🇪 瑞典 010
+  name: 378,508,509,536,537,636|🇸🇪 瑞典 007
   network: ws
   port: '31002'
   server: 37.120.209.126
@@ -227,15 +239,44 @@ proxies:
   server: 121.127.46.147
   type: ss
 - country: 🇪SE
-  name: 435,436|🇸🇪SE_88
+  name: 435,436|🇸🇪SE_66
   password: FkQH0Q5EFneySv20Qj3yoArD2GSb2XZF
   port: 443
   server: 95.143.196.32
   skip-cert-verify: true
   type: trojan
   udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #2240'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 62.93.166.155
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #3060'
+  network: xhttp
+  port: 8444
+  reality-opts:
+    public-key: jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ
+    short-id: 635a76c25a4b1820
+  server: leviko-se1541.shopingggg.ir
+  servername: www.amd.com
+  tls: false
+  type: vless
+  uuid: 95580a09-cce7-4b62-af74-a514083ba9e4
+  ws-opts:
+    headers:
+      Host: www.amd.com
+    path: /xh
 - client-fingerprint: firefox
-  name: '456|US美国(mibei77.com 米贝节点分享) #126'
+  name: '456|US美国(mibei77.com 米贝节点分享) #116'
   network: tcp
   port: 443
   reality-opts:
@@ -265,96 +306,39 @@ proxies:
   server: 13.60.149.22
   sni: trojan.burgerip.co.uk
   type: trojan
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: cc7ad600b3af
-  name: '502,551|🇸🇪SE_2|1021KB/s #1'
-  network: grpc
+- auth: V_PzBLuAVI339iLj3pn7Opbd
+  name: '502,514,551,566,568|🇸🇪 瑞典 | SWE #4'
+  password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
-  server: 45.86.158.103
-  servername: 0ec80ag.se-p1.hopnode.icu
-  tls: true
-  type: vless
-  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 5cf02f416c89
-  name: '502,551|🇸🇪SE_3|1.4MB/s #1'
-  network: grpc
-  port: 443
-  server: f1a8d9g.se5.hopnode.icu
-  servername: f1a8d9g.se5.hopnode.icu
-  tls: true
-  type: vless
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-- name: '508,509|瑞典 006 #1'
-  network: ws
-  port: 80
-  server: 146.75.55.82
-  servername: rtakp.ir
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 83b3d135-0ab9-4898-8fbf-b0334681b8fb
-  ws-opts:
-    headers:
-      Host: rtakp.ir
-    path: /download?ed=2560
-- name: '508,509|瑞典 007 #1'
-  network: ws
-  port: 443
-  server: pscresearch.faculty.ucdavis.edu
-  servername: ihvtcd6ybun.com
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8d391797-01f4-4393-92d0-504c96ca4c29
-  ws-opts:
-    headers:
-      Host: ihvtcd6ybun.com
-    path: ws/?ed=2048
-- alterId: 0
-  cipher: auto
-  name: 508,509,636|🇸🇪 瑞典 008
-  network: tcp
-  port: '35500'
-  server: 148.135.184.84
+  server: starlink-se.251313.xyz
   skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 744847f4-8549-4bab-a8e4-6b410d271c16
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: 519|🇸🇪237820 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: yrv38qwan34ik795
-  password: mcfnc10qzs0jt5g5
-  port: 24415
-  server: mahan.drag0n.ir
-  sni: mahan.drag0n.ir
+  sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: 519|🇸🇪237819 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: yrv38qwan34ik795
-  password: mcfnc10qzs0jt5g5
-  port: 49600
-  server: mahan.drag0n.ir
-  sni: mahan.drag0n.ir
-  tls: false
-  type: hysteria2
+- client-fingerprint: chrome
+  name: '508,509|瑞典 010 #1'
+  network: xhttp
+  port: 443
+  server: 146.75.57.111
+  servername: cdn.akamai.steamstatic.com
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0632a4e7-d55a-4d17-a47b-9958b471be90
+- client-fingerprint: chrome
+  name: '508,509|瑞典 013 #1'
+  network: xhttp
+  port: 443
+  server: 146.75.57.238
+  servername: cdn.akamai.steamstatic.com
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2373eb03-66b2-4f42-bb40-95db8b210877
 - client-fingerprint: chrome
   name: '523,524|🇸🇪_瑞典 #1'
   network: ws
@@ -422,6 +406,293 @@ proxies:
   type: trojan
   ws-opts:
     path: /images
+- client-fingerprint: chrome
+  name: 580|🇸🇪瑞典丨yoyapai.com
+  network: ws
+  port: 8443
+  server: 193.232.178.149
+  servername: edge.yzkvm.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  ws-opts:
+    headers:
+      Host: edge.yzkvm.top
+    path: '%2F'
+- client-fingerprint: chrome
+  name: 580|🇸🇪SE_1|803KB/s|M003-260806 01
+  network: ws
+  port: 1443
+  server: 2.26.91.98
+  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+  tls: true
+  type: vless
+  uuid: 9ba09caf-da90-48ef-9dac-1a4611bc88d1
+  ws-opts:
+    headers:
+      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+    path: /@Marisa_kristi
+- client-fingerprint: chrome
+  name: 580|🇸🇪SE_3|670KB/s|M003-260806 01
+  network: ws
+  port: 1443
+  server: 2.26.91.98
+  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
+  tls: true
+  type: vless
+  uuid: fd30c61d-82bf-449c-aa9e-565d0ab64b75
+  ws-opts:
+    headers:
+      Host: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
+    path: /@Marisa_kristi
+- client-fingerprint: chrome
+  name: 580|🇸🇪SE_4|919KB/s|M003-260806 01
+  network: ws
+  port: 443
+  server: 172.67.210.146
+  servername: r5zenrelur2s.pqzdileiu8es.workers.dev
+  tls: true
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-4eef5adc237a
+  ws-opts:
+    headers:
+      Host: r5zenrelur2s.pqzdileiu8es.workers.dev
+    path: /stream/PANEL_ZEUS/4eef5adc237a/loc-1
+- client-fingerprint: chrome
+  name: 580|🇸🇪SE_5|332KB/s|M003-260806 01
+  network: ws
+  port: 443
+  server: 104.24.143.217
+  servername: r5zenrelur2s.pqzdileiu8es.workers.dev
+  tls: true
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-4eef5adc237a
+  ws-opts:
+    headers:
+      Host: r5zenrelur2s.pqzdileiu8es.workers.dev
+    path: /stream/PANEL_ZEUS/4eef5adc237a/loc-1
+- client-fingerprint: chrome
+  name: 580|🇸🇪SE_6|1.0MB/s|M003-260806 01
+  network: ws
+  port: 443
+  server: 104.25.155.45
+  servername: r5zenrelur2s.pqzdileiu8es.workers.dev
+  tls: true
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-4eef5adc237a
+  ws-opts:
+    headers:
+      Host: r5zenrelur2s.pqzdileiu8es.workers.dev
+    path: /stream/PANEL_ZEUS/4eef5adc237a/loc-1
+- name: 580|🇸🇪SE_7|1.4MB/s|T001-260618 01
+  network: ws
+  port: 8080
+  server: 188.114.97.6
+  tls: false
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-4eef5adc237a
+  ws-opts:
+    headers:
+      Host: r5zenrelur2s.pqzdileiu8es.workers.dev
+    path: /stream/PANEL_ZEUS/4eef5adc237a/loc-1
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: TunService
+  name: 580|🇸🇪SE_8|319KB/s|B007-260618 01
+  network: grpc
+  port: 33743
+  reality-opts:
+    public-key: wGMBs7bvzyzA0-OUiwSkOOTDEMdxEOsSdRzxiP8GGQY
+  server: 193.42.39.10
+  servername: www.google.com
+  tls: false
+  type: vless
+  uuid: b3a11068-1a7e-4643-85de-7c82cce46943
+- client-fingerprint: chrome
+  name: 580|🇸🇪SE_10|972KB/s|M003-260806 01
+  network: ws
+  port: 444
+  server: 84.22.150.239
+  servername: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
+  tls: true
+  type: vless
+  uuid: dc83276f-268a-4b18-9f63-63c73e11ffd8
+  ws-opts:
+    headers:
+      Host: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
+    path: /@Marisa_kristi
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: TunService
+  name: 580|未知 VLESS-1013 | free-nodes
+  network: grpc
+  port: 33743
+  reality-opts:
+    public-key: wGMBs7bvzyzA0-OUiwSkOOTDEMdxEOsSdRzxiP8GGQY
+  server: 79.141.174.147
+  servername: www.google.com
+  tls: false
+  type: vless
+  uuid: b3a11068-1a7e-4643-85de-7c82cce46943
+- client-fingerprint: chrome
+  name: 580|🇸🇪SE_13|405KB/s|M002-260618 01
+  network: ws
+  port: 43788
+  server: 89.22.224.146
+  servername: kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev
+  tls: true
+  type: vless
+  uuid: 49a6eeaf-7dbf-4aa5-ba21-b36cd47e724e
+  ws-opts:
+    headers:
+      Host: kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev
+    path: /@Marisa_kristi
+- client-fingerprint: chrome
+  name: 580|🇸🇪SE_14|445KB/s|M003-260806 01
+  network: ws
+  port: 43788
+  server: 89.22.224.146
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  tls: true
+  type: vless
+  uuid: 6fbd9bd1-ccd4-4e2f-a918-a0f871965763
+  ws-opts:
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+    path: /@Marisa_kristi
+- client-fingerprint: unsafe
+  name: 580|🇸🇪SE_15|336KB/s|M003-260806 01
+  network: ws
+  port: 443
+  server: 104.18.80.149
+  servername: zeus-panel-mvtum1.mahdiharchegani.workers.dev
+  tls: true
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-4017ea8bea78
+  ws-opts:
+    headers:
+      Host: zeus-panel-mvtum1.mahdiharchegani.workers.dev
+    path: /stream/PANEL_ZEUS/4017ea8bea78/loc-4
+- client-fingerprint: edge
+  grpc-opts:
+    grpc-service-name: TunService
+  name: 580|🇸🇪SE_16|257KB/s|A004-260618 01
+  network: grpc
+  port: 9458
+  reality-opts:
+    public-key: wGMBs7bvzyzA0-OUiwSkOOTDEMdxEOsSdRzxiP8GGQY
+  server: 91.193.17.156
+  servername: www.google.com
+  tls: false
+  type: vless
+  uuid: b3a11068-1a7e-4643-85de-7c82cce46943
+- name: 580|🇸🇪SE_17|2.6MB/s|A004-260618 01
+  password: 29ffde49-e1d6-4dcd-a135-352920f9f0b8
+  port: 25443
+  server: se-node.rumedia-cdn.com
+  sni: cf2.rumedia-cdn.com
+  tls: false
+  type: hysteria2
+- client-fingerprint: chrome
+  name: 580|🇸🇪SE_20|429KB/s|F003-260618 01
+  network: ws
+  port: 1443
+  server: 2.26.91.98
+  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+  tls: true
+  type: vless
+  uuid: d4c6b1ad-9ec4-4273-854a-f0bbf0448ab6
+  ws-opts:
+    headers:
+      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+    path: /@Marisa_kristi
+- name: 580|🇸🇪SE_21|515KB/s|M003-260806 01
+  network: ws
+  port: 8081
+  server: 143.246.194.60
+  tls: false
+  type: vless
+  uuid: 54ee5e59-55a3-4599-83ff-0c67b3f411b2
+  ws-opts:
+    path: /vless-test
+- name: 580|🇸🇪SE_23|1.9MB/s|C002-260622 01
+  password: 19f72087-4591-4d72-930b-2697078ec2be
+  port: 4433
+  server: se.xiaoliyu.cyou
+  skip-cert-verify: true
+  sni: se.xiaoliyu.cyou
+  tls: false
+  type: hysteria2
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 580|🇸🇪SE_24|1006KB/s|M003-260806 0...
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: x6p656szvu_3CKLsJ4NtkooRvdTVGx7IoPca_p58_jA
+    short-id: fb442438e2223836
+  server: svvedko.nxxzxaw.beer
+  servername: svvedko.nxxzxaw.beer
+  tls: false
+  type: vless
+  uuid: 4bdeee92-97e8-414d-bef6-ec1d5e2ab73b
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 580|🇸🇪SE_26|2.1MB/s|T001-260618 01
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: CetY_ReGID1LBH275yWlxxOctI82PtgxR-fjYSRTKzM
+    short-id: 8a2b3c4d5e6f7012
+  server: 31.76.3.34
+  servername: tradingview.com
+  tls: false
+  type: vless
+  uuid: 0d628b17-8ac4-49b9-a422-6b99077bfdf6
+- name: 580|🇸🇪SE_27|1.5MB/s|A004-260618 01
+  network: ws
+  port: 8081
+  server: 143.246.195.98
+  tls: false
+  type: vless
+  uuid: 54ee5e59-55a3-4599-83ff-0c67b3f411b2
+  ws-opts:
+    path: /vless-test
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 580|🇸🇪SE_29|466KB/s|A004-260618 01
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: x6p656szvu_3CKLsJ4NtkooRvdTVGx7IoPca_p58_jA
+    short-id: fb442438e2223836
+  server: 5.157.10.147
+  servername: svvedko.nxxzxaw.beer
+  tls: false
+  type: vless
+  uuid: 4bdeee92-97e8-414d-bef6-ec1d5e2ab73b
+- client-fingerprint: chrome
+  name: 580|🇸🇪SE_30|630KB/s|F003-260618 01
+  network: ws
+  port: 443
+  server: 144.31.217.95
+  servername: shuma.ccwu.cc
+  tls: true
+  type: vless
+  uuid: c18b978e-1c4e-415c-8bea-07942b563a64
+  ws-opts:
+    headers:
+      Host: shuma.ccwu.cc
+    path: /
+- client-fingerprint: chrome
+  name: 580|🇸🇪_SE_瑞典
+  port: 8443
+  server: 79.127.249.221
+  servername: ams1.fromblancwithlove.com
+  tls: true
+  type: vless
+  uuid: 394f6981-a782-4779-9a85-e6cf22935d93
 - name: '727,728,729|🇸🇪 瑞典1 #1'
   password: 升级订阅解锁全部节点
   port: 443
