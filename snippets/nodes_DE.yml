@@ -1,10 +1,22 @@
 proxies:
 - cipher: aes-256-gcm
-  name: 306,378,519,537,538|🇩🇪DE-213.202.208.199-0474 | 0....
+  name: 306,378,537,538|🇩🇪DE-213.202.208.199-0474 | 0....
   password: RexnBgU7EV5ADxG
   port: 7001
   server: 213.202.208.199
   type: ss
+- alpn:
+  - http/1.1
+  name: '306,340,502,514,551|🇫🇮[www.v2nodes.com] trojan-FI-... #2'
+  network: ws
+  password: ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs
+  port: 443
+  server: 5.222.50.86
+  skip-cert-verify: false
+  sni: 5.222.50.86
+  type: trojan
+  ws-opts:
+    path: /connect/c793b4d749868ce5ebc23da06570f20e
 - cipher: chacha20-ietf-poly1305
   name: 356|🇩🇪1 |  1.6MB/s
   password: oXGp1+ihlfKg826H
@@ -849,7 +861,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: 378,438,508,509,537,636|🇩🇪 德国 017
+  name: 378,456,508,509,537,636|🇩🇪 德国 017
   network: ws
   port: '8080'
   server: 172.104.240.130
@@ -2283,26 +2295,15 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: 438,508,509,574,636|🇬🇧 英国 034
+  name: '453,456|🇩🇪DE德国 #1'
   network: tcp
-  port: '4443'
-  server: 178.105.180.142
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
-- alterId: 0
-  cipher: auto
-  name: 453,456,574|未知125
-  network: tcp
-  port: 52080
+  port: '52080'
   server: 23.165.200.150
   servername: ''
-  skip-cert-verify: true
-  tls: true
+  tls: false
   type: vmess
   uuid: 672cdade-bb05-4c86-b578-e5d09b79524a
-- name: 453,456|🇫🇷FR_12|320KB/s|C002-260622 [e...
+- name: '453,456|DE德国(mibei77.com 米贝节点分享) #17'
   network: ws
   password: 19877587-ed94-4033-88cd-4ac50a5e8718
   port: 443
@@ -2409,19 +2410,32 @@ proxies:
     path: '%2Fimages'
 - alterId: 0
   cipher: auto
-  name: 456,477,482,508,509,636|🇩🇪 德国 029
-  network: tcp
-  packet-encoding: xudp
-  port: '1270'
-  server: 193.108.119.87
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sub_tag: K001-260618
+  name: 456,536|🇩🇪DE-172.104.240.130-1764
+  network: ws
+  port: 443
+  server: vlesse.fsonwon.tech
+  servername: ''
   tls: true
   type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
+  ws-opts:
+    headers:
+      Host: vlesse.fsonwon.tech
+    path: /vmess
+- alterId: 0
+  cipher: auto
+  name: 456,536|🇩🇪DE-172.104.240.130-1765
+  network: ws
+  port: 8080
+  server: vlesse.fsonwon.tech
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
+  ws-opts:
+    headers:
+      Host: vlesse.fsonwon.tech
+    path: /vmess
 - name: '460|德国_Frankfurt am Main #3'
   network: ws
   password: NISHIKUITAN222
@@ -2663,7 +2677,7 @@ proxies:
   udp: true
   uuid: 672cdade-bb05-4c86-b578-e5d09b79524a
 - client-fingerprint: chrome
-  name: 476,477,481,482,580|🇫🇷FR_1462|404KB/s|C002-260622 ...
+  name: '476,477,481,482|🇫🇷FR_12|320KB/s|C002-260622 [5... #1'
   network: ws
   password: 19877587-ed94-4033-88cd-4ac50a5e8718
   port: 443
@@ -2676,7 +2690,25 @@ proxies:
   type: trojan
   udp: true
   ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J710F Build/NRD90M) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
     path: /WangCai-8
+- alterId: 0
+  cipher: auto
+  name: 477,482,508,509,636|🇩🇪 德国 029
+  network: tcp
+  packet-encoding: xudp
+  port: '1270'
+  server: 193.108.119.87
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
@@ -2732,7 +2764,7 @@ proxies:
   uuid: 92a048ec-a160-497e-8069-c2e902626d7a
 - alterId: 0
   cipher: auto
-  name: 508,509,636|🇩🇪 德国 026
+  name: 508,509,574,636|🇩🇪 德国 026
   network: tcp
   port: '80'
   server: 128.140.109.232
@@ -2780,54 +2812,21 @@ proxies:
   type: ss
 - alterId: 0
   cipher: auto
-  name: '523,524|🇩🇪_德国 (30) #1'
-  network: ws
-  port: 80
-  server: 91.107.169.224
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
-  ws-opts:
-    v2ray-http-upgrade: true
-- cipher: chacha20-ietf-poly1305
-  name: '523,524|🇩🇪_德国 (16) #1'
-  password: SWBJ2eOCrLJkAAA
-  port: 443
-  server: 136.176.66.193
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 536|🇩🇪DE-172.104.240.130-1765
-  network: ws
-  port: 8080
-  server: vlesse.fsonwon.tech
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  ws-opts:
-    headers:
-      Host: vlesse.fsonwon.tech
-    path: /vmess
-- alterId: 0
-  cipher: auto
-  name: 536|🇩🇪DE-172.104.240.130-1764
+  name: '523,524|🇩🇪_德国 (6) #1'
   network: ws
   port: 443
-  server: vlesse.fsonwon.tech
-  servername: ''
+  server: 111.88.74.167
+  servername: renderer-stream-2-62.mirra.now
+  skip-cert-verify: false
+  sni: renderer-stream-2-62.mirra.now
   tls: true
   type: vmess
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
+  udp: true
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
   ws-opts:
     headers:
-      Host: vlesse.fsonwon.tech
-    path: /vmess
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
 - name: 536|🇩🇪DE-77.239.98.161-0528
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -2899,47 +2898,6 @@ proxies:
   server: free.2weradf.xyz
   type: ss
   udp: true
-- name: '580|DE德国(mibei77.com 米贝节点分享) #43'
-  network: ws
-  password: humanity
-  port: 443
-  server: 88.198.82.150
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  type: trojan
-  ws-opts:
-    path: '%2Fassignment'
-- name: 580|🇩🇪DE_108|1.7MB/s|R002-260618 0...
-  network: tcp
-  password: M7v%w11Se*
-  port: 443
-  server: dggg.wsone.icu
-  skip-cert-verify: true
-  sni: dggg.wsone.icu
-  type: trojan
-- name: 580|🇩🇪DE_211|610KB/s|P002-260618 0...
-  network: ws
-  password: TAJhE0BC0_S1JDm9EmQxyLS64uC8ekbr
-  port: 9433
-  server: de2.x8lab.org
-  sni: de2.x8lab.org
-  type: trojan
-  ws-opts:
-    path: /chatbot
-- alterId: 0
-  cipher: auto
-  name: 580|DE VMESS-1391 | free-nodes
-  network: ws
-  port: '80'
-  server: fr3.niekotin.de
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 59e29918-53b3-4fa2-becf-56a601f33998
-  ws-opts:
-    headers:
-      Host: fr3.niekotin.de
-    path: /vmess
 - name: '727,728,729|🇩🇪 德国4 #1'
   password: 升级订阅解锁全部节点
   port: 443
