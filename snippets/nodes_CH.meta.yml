@@ -31,7 +31,67 @@ proxies:
   type: ss
 - alterId: 0
   cipher: auto
-  name: '306,566|🇨🇭 瑞士 | CHE 3 #4'
+  name: 306|Switzerland_Locarno_vmess_1018...
+  port: 11371
+  server: 178.83.209.123
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 306|Switzerland_Locarno_vmess_1019...
+  port: 11371
+  server: 178.83.209.114
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '306|Switzerland_Locarno_vmess_1019... #1'
+  port: 11371
+  server: 178.83.209.33
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '306,514|🇨🇭 瑞士 | CHE #1 #2'
+  network: tcp
+  port: 11371
+  server: 178.83.209.123
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '306,514|🇨🇭 瑞士 | CHE #3 #2'
+  network: tcp
+  port: 11371
+  server: 178.83.209.114
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '306,514|🇨🇭 瑞士 | CHE #6 #1'
+  network: tcp
+  port: 11371
+  server: 178.83.209.33
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 306|Switzerland_Locarno_vmess_1118...
   port: 11371
   server: 178.83.209.78
   servername: xmfhlpy.com
@@ -41,9 +101,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '306,340,502,514,551,568|🇨🇭 瑞士 | CHE #12'
+  name: '306,340,502,551|🇨🇭 瑞士 | CHE #3 #3'
   network: tcp
-  port: '11371'
+  port: 11371
   server: 178.83.209.78
   servername: xmfhlpy.com
   tls: true
@@ -197,19 +257,21 @@ proxies:
     headers:
       Host: ch2.skskks.top
     path: '%2Fxh'
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '438,717|UN【高速节点：https://vip.a3f.xyz】12... #8'
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.153.233.25
-  servername: cloudflare.com
-  tls: false
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: 438,453,456|🇨🇭CH_2|86KB/s|B007-260618 [259...
+  network: xhttp
+  port: 8010
+  server: 185.103.164.69
+  servername: ch3.skskks.top
+  tls: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+  ws-opts:
+    headers:
+      Host: ch3.skskks.top
+    path: '%2Fxh'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '453,456,580|🇨🇭CH瑞士丨yoyapai.com #6'
@@ -288,21 +350,6 @@ proxies:
   ws-opts:
     headers:
       Host: ch2.skskks.top
-    path: '%2Fxh'
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: 453,456|🇨🇭CH_2|86KB/s|B007-260618 [259...
-  network: xhttp
-  port: 8010
-  server: 185.103.164.69
-  servername: ch3.skskks.top
-  tls: true
-  type: vless
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  ws-opts:
-    headers:
-      Host: ch3.skskks.top
     path: '%2Fxh'
 - alpn:
   - h2
@@ -653,61 +700,109 @@ proxies:
   type: vless
   udp: true
   uuid: b6606cb0-e15d-4813-94af-985028c4b9f3
-- client-fingerprint: chrome
-  name: '523,524|🇨🇭_瑞士 #1'
-  network: ws
-  port: 8443
-  server: 179.237.105.131
-  servername: alphefedo7865.pages.dev
-  skip-cert-verify: false
-  sni: alphefedo7865.pages.dev
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '514|🇨🇭 瑞士 | CHE #4 #2'
+  port: 52014
+  server: 82.153.233.43
+  servername: cloudflare.com
   tls: true
   type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: alphefedo7865.pages.dev
-    path: /
-- client-fingerprint: ios
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '523,524|🇨🇭_瑞士 (2) #1'
-  port: 443
-  reality-opts:
-    public-key: W1F26bsbRDoMViVwcUoQ367J2B10WQbCMQgpgQaWeBo
-    short-id: d8f87a4176290377
-  server: 151.145.192.109
-  servername: cdn.external.exit70.eclipsecore.is
-  skip-cert-verify: false
-  sni: cdn.external.exit70.eclipsecore.is
-  tls: true
-  type: vless
-  udp: true
-  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '523,524|🇨🇭_瑞士 (4) #1'
+  name: '566|🇨🇭 瑞士 | CHE #9'
+  network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 178.94.213.7
+  server: 178.83.209.16
   servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
   tls: true
   type: vless
-  udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: '523,524|🇨🇭_瑞士 (3) #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.74
-  skip-cert-verify: false
-  tls: false
-  type: ss
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '566|🇨🇭 瑞士 | CHE 2 #1'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.83.209.43
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: '566|🇨🇭 瑞士 | CHE 3 #4'
+  port: 11371
+  server: 82.153.233.42
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '566|🇨🇭 瑞士 | CHE 5 #4'
+  port: 1270
+  server: 186.190.215.188
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '566|🇨🇭 瑞士 | CHE 7 #1'
+  port: 11371
+  server: 178.83.209.150
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 566|🇨🇭 瑞士 | CHE 8
+  port: 1270
+  server: 82.153.233.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '568|🇨🇭 瑞士 | CHE #12'
+  network: tcp
+  port: '1270'
+  server: 186.190.215.188
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '568|🇨🇭 瑞士 | CHE #13'
+  network: tcp
+  port: '11371'
+  server: 178.83.209.150
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '568|🇨🇭 瑞士 | CHE #14'
+  network: tcp
+  port: '1270'
+  server: 82.153.233.17
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   name: 580|🇨🇭CH_2|654KB/s|B007-260618 01
   network: ws
