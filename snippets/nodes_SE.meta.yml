@@ -1,43 +1,90 @@
 proxies:
 - cipher: aes-256-gcm
-  name: 306,378,537,538|SE-45.159.13.9-0593 | 46.947MB
+  name: '306,378,477,482,537|🇪SE-45.159.13.9-0323 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 45.159.13.9
+  sub_tag: C001-260618
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: 306,378,537,538|SE-138.199.55.243-0594 | 46.56...
+  name: '306,378,477,482,537|🇪SE-138.199.55.243-0330 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 138.199.55.243
+  sub_tag: M003-260806
   type: ss
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '340,502,514,551|🇸🇪 瑞典 | SWE #3 #3'
-  port: 52014
-  server: 151.247.88.34
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
 - alterId: 0
   cipher: auto
-  name: '340|🇸🇪 瑞典 | SWE #2'
-  network: tcp
+  name: '306,566|🇸🇪 瑞典 | SWE 3 #2'
   port: 11371
-  server: 45.159.13.15
+  server: 138.199.55.236
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '306,340,514,568|🇸🇪 瑞典 | SWE #6'
+  network: tcp
+  port: '11371'
+  server: 138.199.55.236
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '340,566,568|🇸🇪 瑞典 | SWE #4'
-  password: 3eb7c0bc-7e98-4eb2-bcda-a083b977c843
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+  name: '340,453,477,482,494,502,514,551|🇸🇪[www.v2nodes.com] vless-SE-1... #3'
+  network: grpc
+  packet-encoding: xudp
+  port: 48115
+  server: 138.124.86.230
+  servername: 138-124-86-230.sslip.io
+  skip-cert-verify: false
+  sub_tag: A001-260618
+  tls: true
+  type: vless
   udp: true
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  xudp: true
+- client-fingerprint: chrome
+  name: '340,514,566|🇸🇪 瑞典 | SWE 2 #2'
+  network: xhttp
+  port: 443
+  server: local.bntabriz.ir
+  servername: cdn.akamai.steamstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 72efeb69-c148-56a3-bf35-9089d36822e7
+  xhttp-opts:
+    host: cameron.global.ssl.fastly.net
+    mode: auto
+    path: /
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
+  name: 340,514,566|🇸🇪 瑞典 | SWE 4
+  network: xhttp
+  port: 443
+  server: vpnosiris-id-3.avngshop.ir
+  servername: office.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9008de31-e247-6e77-b540-0adbcffcc3a4
+  xhttp-opts:
+    host: ulvazoren.global.ssl.fastly.net
+    mode: auto
+    path: /
+    sc-max-each-post-bytes: 32768
+    sc-min-posts-interval-ms: 5
+    x-padding-bytes: 32-256
 - alterId: 0
   cipher: auto
   name: '362,363|🇸🇪 SE 057 |  20.8MB/s #1'
@@ -57,9 +104,9 @@ proxies:
   type: trojan
 - alterId: 64
   cipher: auto
-  name: 378,508,509,536,537,636|🇸🇪 瑞典 009
+  name: '378,508,509,536,537|SE-37.120.209.126-1465 #1'
   network: ws
-  port: '31002'
+  port: 31002
   server: 37.120.209.126
   servername: ''
   skip-cert-verify: false
@@ -70,7 +117,7 @@ proxies:
     headers:
       Host: www.68547476.xyz
     path: /path/191019072927
-- name: '378,536,537|SE-13.48.202.26-2204 #1'
+- name: '378,536,537|SE-13.48.202.26-2212 #1'
   password: telegram-id-privatevpns
   port: 22222
   server: 13.48.202.26
@@ -79,7 +126,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: '378,536,537|SE-13.50.153.230-3359 #1'
+  name: '378,536,537|SE-13.50.153.230-3370 #1'
   network: ws
   port: 25289
   server: 13.50.153.230
@@ -91,13 +138,13 @@ proxies:
   ws-opts:
     path: /
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|SE-13.49.241.14-4734 #1'
+  name: '378,537|SE-13.49.241.14-4745 #1'
   password: pydQILh06AvJ
   port: 27092
   server: 13.49.241.14
   type: ss
 - country: 🇪SE
-  name: '378,435,436,536,537|🇸SE-95.143.196.32-5484 #1'
+  name: '378,435,436,536,537|SE-95.143.196.32-5542 #1'
   password: FkQH0Q5EFneySv20Qj3yoArD2GSb2XZF
   port: 443
   server: 95.143.196.32
@@ -105,65 +152,65 @@ proxies:
   type: trojan
   udp: true
 - cipher: aes-256-cfb
-  name: '378,537|🇸SE-37.19.222.214-7820 #1'
+  name: '378,537|🇸SE-37.19.222.214-7888 #1'
   password: asdKkaskJKfnsa
   port: 443
   server: 37.19.222.214
   type: ss
 - cipher: aes-256-cfb
-  name: '378,537|🇪SE-37.19.222.213-7821 #1'
+  name: '378,537|🇪SE-37.19.222.213-7889 #1'
   password: asdKkaskJKfnsa
   port: 443
   server: 37.19.222.213
   type: ss
 - cipher: aes-256-cfb
-  name: '378,537|🇸🇪SE-37.19.222.212-7822 #2'
+  name: '378,537|🇸🇪SE-37.19.222.212-7890 #1'
   password: asdKkaskJKfnsa
   port: 443
   server: 37.19.222.212
   type: ss
 - cipher: aes-256-cfb
-  name: '378,537|🇸🇪SE-37.19.222.211-7823 #2'
+  name: '378,537|🇸🇪SE-37.19.222.211-7891 #1'
   password: asdKkaskJKfnsa
   port: 443
   server: 37.19.222.211
   type: ss
-- name: '378,536,537|🇸🇪SE-16.171.58.121-8222 #2'
+- name: '378,536,537|🇸🇪SE-16.171.58.121-8290 #1'
   password: telegram-id-privatevpns
   port: 22222
   server: 16.171.58.121
   skip-cert-verify: false
   sni: trj.rollingnext.co.uk
   type: trojan
-- name: '378,536,537|🇸SE-13.50.16.231-8377 #1'
+- name: '378,536,537|🇸SE-13.50.16.231-8445 #1'
   password: telegram-id-privatevpns
   port: 22222
   server: 13.50.16.231
   skip-cert-verify: false
   sni: trj.rollingnext.co.uk
   type: trojan
-- name: '378,536,537|🇸🇪SE-13.49.46.49-8378 #2'
+- name: '378,536,537|🇸🇪SE-13.49.46.49-8446 #1'
   password: telegram-id-privatevpns
   port: 22222
   server: 13.49.46.49
   skip-cert-verify: false
   sni: trj.rollingnext.co.uk
   type: trojan
-- name: '378,536,537|🇸🇪SE-13.49.224.224-8382 #2'
+- name: '378,536,537|🇸🇪SE-13.49.224.224-8450 #1'
   password: telegram-id-directvpn
   port: 22222
   server: 13.49.224.224
   skip-cert-verify: false
   sni: trj.rollingnext.co.uk
   type: trojan
-- name: '378,536,537|🇸🇪SE-13.48.45.205-8385 #2'
+- name: '378,536,537|🇸🇪SE-13.48.45.205-8453 #1'
   password: telegram-id-privatevpns
   port: 22222
   server: 13.48.45.205
   skip-cert-verify: false
   sni: trj.rollingnext.co.uk
   type: trojan
-- name: '378,536,537|🇸🇪SE-13.48.105.114-8391 #2'
+- name: '378,536,537|🇸🇪SE-13.48.105.114-8459 #1'
   password: telegram-id-directvpn
   port: 22222
   server: 13.48.105.114
@@ -171,14 +218,14 @@ proxies:
   sni: trj.rollingnext.co.uk
   type: trojan
 - cipher: aes-256-cfb
-  name: '378,537|🇸SE-121.127.46.147-8402 #1'
+  name: '378,537|🇸SE-121.127.46.147-8470 #1'
   password: f8f7aCzcPKbsF8p3
   port: 989
   server: 121.127.46.147
   type: ss
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '438|🇸🇪SE_1|1.6MB/s | 福利姬: https://...'
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1618'
   network: tcp
   port: 52014
   reality-opts:
@@ -189,9 +236,13 @@ proxies:
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  ws-opts:
+    headers:
+      Host: cloudflare.com
+    path: /
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '438|🇸🇪SE_2|1.4MB/s | 网盘搜宝: https:/...'
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1649'
   network: tcp
   port: 52014
   reality-opts:
@@ -204,13 +255,39 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 438,456|🇸🇪SE_1|456KB/s|B007-260618 [2b...
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1883'
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   server: 62.93.166.155
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1885'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 62.93.166.164
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1887'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 62.93.166.168
   servername: cloudflare.com
   tls: false
   type: vless
@@ -231,7 +308,7 @@ proxies:
     path: '%2F'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 453,456|🇸🇪SE_22|475KB/s|F003-260618 [9...
+  name: '453,456|AE阿拉伯(mibei77.com 米贝节点分享) #9'
   network: tcp
   port: 52014
   reality-opts:
@@ -242,35 +319,12 @@ proxies:
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: 456|🇸🇪SE_42|479KB/s|C001-260618 [1...
-  network: tcp
-  port: 11371
-  server: 151.247.88.69
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 456|🇸🇪SE_40|467KB/s|M003-260806 [9...
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.247.88.43
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alpn:
   - h3
   - h2
   - http/1.1
   client-fingerprint: ios
-  name: '456|瑞典(mibei77.com 米贝节点分享) #3'
+  name: '456|瑞典(mibei77.com 米贝节点分享) #1'
   network: ws
   port: 8443
   server: 193.180.211.92
@@ -284,7 +338,7 @@ proxies:
     path: '%2F%3Fed%3D2560'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 456|🇸🇪SE_23|479KB/s|F003-260618 [2...
+  name: '456|瑞典(mibei77.com 米贝节点分享) #2'
   network: tcp
   port: 52014
   reality-opts:
@@ -295,244 +349,6 @@ proxies:
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 456|🇸🇪SE_14|473KB/s|A004-260618 [0...
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 62.93.166.132
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 6017dcf0f4ca
-  name: 456|🇸🇪SE_28|450KB/s|A004-260618 [0...
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: -9BjhPAeRI9jVCSDQ_R0ZL_TQMqwOymyiWe0mgyH-S4
-    short-id: f1ef7dc0c7792a28
-  server: 82.24.154.159
-  servername: 62901fg.se1.tidalnest.shop
-  tls: false
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-- client-fingerprint: edge
-  flow: xtls-rprx-vision
-  name: 456|🇸🇪SE_4|446KB/s|A004-260618 [09...
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 62.93.166.168
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: firefox
-  name: 456|🇸🇪SE_7|427KB/s|M003-260806 [0c...
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  server: 85.117.240.159
-  servername: 6d0d3ct.se5.h1clayd.shop
-  tls: false
-  type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- alterId: 0
-  cipher: auto
-  name: 456|🇸🇪SE_17|459KB/s|B007-260618 [1...
-  network: tcp
-  port: 1270
-  server: 45.159.13.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 456|🇸🇪SE_20|374KB/s|M003-260806 [2...
-  obfs: salamander
-  obfs-password: da46afcd70aee39439c6bfdafa387235
-  password: aa1277571258a76e3274aa6bb30e38aa
-  port: 443
-  server: 48.102.166.185
-  sni: 48.102.166.185
-  tls: false
-  type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: 456|🇸🇪SE_36|450KB/s|B007-260618 [2...
-  network: tcp
-  port: 1270
-  server: 151.247.88.80
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 456|🇸🇪SE_30|374KB/s|M003-260806 [2...
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: ruAzpwPtig08oet77iJgKrYDpL9d2HAVFvyxx9VGBm8
-    short-id: a8c085244d80880c
-  server: 82.24.154.159
-  servername: fa658834.se1.tidalnest.shop
-  tls: false
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-- client-fingerprint: edge
-  flow: xtls-rprx-vision
-  name: 456|🇸🇪SE_9|476KB/s|M003-260806 [32...
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 138.199.55.246
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: 456|🇸🇪SE_13|447KB/s|A004-260618 [4...
-  network: tcp
-  port: 11371
-  server: 151.247.88.87
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 456|🇸🇪SE_31|454KB/s|G001-260618 [5...
-  network: tcp
-  port: 11371
-  server: 151.247.88.42
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 456|🇸🇪SE_19|441KB/s|M003-260806 [5...
-  network: tcp
-  port: 11371
-  server: 62.93.166.180
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 456|🇸🇪SE_8|445KB/s|M003-260806 [6b...
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 6AIyGxXjBSWg9T4VTfneMZWgZjQrPVY6u9SdAHyouUw
-    short-id: af6daddea82034a1
-  server: 5.178.109.69
-  servername: www.tetrapak.com
-  tls: false
-  type: vless
-  uuid: 08c66d85-3958-48f7-9292-b09585e21774
-- alterId: 0
-  cipher: auto
-  name: 456,574|未知44
-  network: tcp
-  port: 1270
-  server: 62.93.166.184
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 456|🇸🇪SE_41|442KB/s|M003-260806 [a...
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.247.88.79
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: 456|🇸🇪SE_15|450KB/s|B004-260618 [a...
-  network: tcp
-  port: 1270
-  server: 138.199.55.230
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 456|🇸🇪SE_16|477KB/s|B004-260618 [a...
-  network: raw
-  port: 1270
-  server: 138.199.55.230
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 456|🇸🇪SE_33|486KB/s|M003-260806 [c...
-  network: tcp
-  port: 11371
-  server: 151.247.88.33
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 456|🇸🇪SE_34|461KB/s|B007-260618 [d...
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 62.93.166.164
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: 456|🇸🇪SE_37|473KB/s|B007-260618 [f...
-  network: tcp
-  port: 1270
-  server: 62.93.166.148
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
-  name: 456|🇸🇪SE_12|395KB/s|A004-260618 [f...
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  server: 48.103.230.79
-  servername: 6d0d3ct.se5.h1clayd.shop
-  tls: false
-  type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
 - name: 468|瑞典_021805001+L30
   password: telegram-id-privatevpns
   port: 22222
@@ -548,16 +364,155 @@ proxies:
   server: 13.60.149.22
   sni: trojan.burgerip.co.uk
   type: trojan
+- alterId: 0
+  cipher: auto
+  name: '477,482|🇸SE_17|450KB/s|B004-260618 [03... #1'
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 138.199.55.230
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: B004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '477,482|🇪SE_22|81KB/s|M003-260806 [068... #1'
+  network: ws
+  packet-encoding: xudp
+  port: 8443
+  server: 74m6p37e.easyiran.org
+  servername: 74m6p37e.easyiran.org
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 849b0eac-dbdb-42a5-9812-d6e8f8e142f7
+  ws-opts:
+    headers:
+      Host: 74m6p37e.easyiran.org
+      User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.90 Safari/537.36
+    path: /
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8173'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 138.199.55.230
+  servername: ''
+  skip-cert-verify: false
+  sub_tag: B004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: '477,482|🇸SE_13|325KB/s|R002-260618 [28... #1'
+  password: x
+  port: 7167
+  server: fireside.bringyour.com
+  sni: fireside.bringyour.com
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 06H2R4OOLSHOVDSV8Q3LSCK4JBG6IKB7P6220JTVLMP9N7JQ4JHIBORMCG
+- alterId: 0
+  cipher: auto
+  name: '477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #10407'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 62.93.166.184
+  servername: ''
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8494'
+  network: tcp
+  packet-encoding: xudp
+  port: 11371
+  server: 151.247.88.87
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: '477,482|🇸🇪SE_9|288KB/s|R002-260618 [79... #1'
+  port: 443
+  server: 146.70.242.130
+  skip-cert-verify: true
+  sni: 146.70.242.130
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: '477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #10144'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 45.159.13.8
+  servername: ''
+  sub_tag: B007-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- cipher: aes-256-gcm
+  name: '477,482|SE_19|529KB/s|F003-260618 [bb7... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.159.13.18
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #10402'
+  network: tcp
+  packet-encoding: xudp
+  port: 11371
+  server: 62.93.166.180
+  servername: ''
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 489|D🔴🇸🇪hos[🤖💬🔮🧩]_dokng.com_1d6b75...
+  name: '489,494|🔥Join+Telegram:@Farah_VPN🟣 #3820'
   network: tcp
   port: 443
   reality-opts:
     public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
   server: 94.185.83.38
   servername: brointelengence.com
-  tls: true
+  tls: false
   type: vless
   uuid: eb11f13e-ac07-0002-95c2-4df2c4851e15
   x-toolall-mihomo: true
@@ -578,8 +533,8 @@ proxies:
   type: vless
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   x-toolall-mihomo: true
-- client-fingerprint: firefox
-  name: 489|C🟠🇸🇪hos[🤖💬🔮🎵]_dokng.com_bee065...
+- client-fingerprint: ''
+  name: '489,494|🔥Join+Telegram:@Farah_VPN🟣 #876'
   network: tcp
   port: 443
   reality-opts:
@@ -587,21 +542,11 @@ proxies:
     short-id: 5d790b096b251cd7
   server: 196.196.148.227
   servername: 6d0d3ct.se5.h1clayd.shop
-  tls: true
+  tls: false
   type: vless
   udp: true
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   x-toolall-mihomo: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: '502,514,551|🇸🇪 瑞典 | SWE #1 #3'
-  port: 443
-  server: vpnosiris-id-3.avngshop.ir
-  servername: office.net
-  tls: true
-  type: vless
-  uuid: 9008de31-e247-6e77-b540-0adbcffcc3a4
 - name: '508,509|瑞典 006 #1'
   network: ws
   port: 80
@@ -619,12 +564,11 @@ proxies:
     path: /download?ed=2560
 - alterId: 0
   cipher: auto
-  name: 508,509,636|🇸🇪 瑞典 007
+  name: '508,509|瑞典 007 #1'
   network: tcp
-  port: '35500'
+  port: 35500
   server: 148.135.184.84
   skip-cert-verify: true
-  tls: false
   type: vmess
   uuid: 744847f4-8549-4bab-a8e4-6b410d271c16
 - client-fingerprint: chrome
@@ -754,19 +698,6 @@ proxies:
   ws-opts:
     headers:
       Host: kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev
-    path: /@Marisa_kristi
-- client-fingerprint: chrome
-  name: 580|🇸🇪SE_14|445KB/s|M003-260806 01
-  network: ws
-  port: 43788
-  server: 89.22.224.146
-  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
-  tls: true
-  type: vless
-  uuid: 6fbd9bd1-ccd4-4e2f-a918-a0f871965763
-  ws-opts:
-    headers:
-      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
     path: /@Marisa_kristi
 - client-fingerprint: unsafe
   name: 580|🇸🇪SE_15|336KB/s|M003-260806 01
