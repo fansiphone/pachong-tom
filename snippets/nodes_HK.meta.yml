@@ -559,7 +559,7 @@ proxies:
     path: /stream?ed=2048
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 340,494,502,514,551|🇭🇰[www.v2nodes.com] vless-HK-1...
+  name: '340,494,502,514,551|🇭🇰[www.v2nodes.com] vless-HK-1... #6'
   port: 34038
   server: prem-n1.go-cdn.dev
   servername: prem.pythoncdn.com
@@ -569,7 +569,7 @@ proxies:
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0282
 - client-fingerprint: chrome
   flow: xtls-rprx-vision-udp443
-  name: '340,494,502,514,551|🇭🇰[www.v2nodes.com] vless-HK-1... #1'
+  name: '340,502,514,551|🇭🇰[www.v2nodes.com] vless-HK-1... #7'
   port: 34038
   server: prem-n1.go-cdn.dev
   servername: prem.pythoncdn.com
@@ -579,38 +579,42 @@ proxies:
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0495
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '340,502,514|香港3|@ripaojiedian #2'
+  name: '340,502,514,551,556,557|香港2|@ripaojiedian #4'
+  network: tcp
   port: 443
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
   server: 191.223.39.187
   servername: www.17173.com
   skip-cert-verify: true
-  tls: true
+  tfo: false
+  tls: false
   type: vless
-  uuid: afad8e36-5e33-4bc3-85c9-ae5d56d38fb7
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '340,502,514|🇭🇰 香港 | HKG #1 #2'
-  port: 52014
-  server: 157.254.25.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  uuid: 940fe5ca-aabe-476b-8670-1eb50ceb325e
 - alterId: 0
   cipher: auto
-  name: '340,378,494,502,514,536,537|🇭🇰HK-47.86.198.75-2412 #1'
+  name: '340,489,514|🇭🇰HK_1|4.5MB/s #1'
   network: ws
-  port: 80
-  server: 47.86.198.75
-  servername: ''
-  skip-cert-verify: false
+  port: 16632
+  server: u11ou.xiaoyan.io
   tls: false
   type: vmess
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  uuid: cd9fca8b-7bc9-4194-8aa3-bdc9366c9329
   ws-opts:
-    headers:
-      Host: realname.chinatelecomhk.com
-    path: /spn.html
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '340,489,514|🇭🇰HK_2|4.4MB/s #1'
+  network: ws
+  port: 16622
+  server: u11ou.xiaoyan.io
+  tls: false
+  type: vmess
+  uuid: cd9fca8b-7bc9-4194-8aa3-bdc9366c9329
+  ws-opts:
+    path: /
 - name: 348|🇭🇰 公益 HK-1
   password: 93ad6904-a3f8-4005-977c-d90663b3d7da
   port: 41051
@@ -1560,50 +1564,21 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: '378,536,537|HK-43.198.91.243-0039 #1'
+  name: '378,537|HK-18.163.116.113-0006 #1'
   network: ws
-  port: 80
-  server: 43.198.91.243
-  servername: ''
+  port: 26346
+  server: 18.163.116.113
   skip-cert-verify: false
   tls: false
   type: vmess
-  uuid: 9f0925ee-2d16-4153-a77e-f6c1c596fd6d
-  ws-opts:
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '378,536,537|🇰HK-43.198.73.251-0040 #1'
-  network: ws
-  port: 80
-  server: 43.198.73.251
-  servername: ''
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  uuid: 9f0925ee-2d16-4153-a77e-f6c1c596fd6d
+  uuid: 30297ab2-ceef-48ae-838f-9ca4bf625da8
   ws-opts:
     headers:
-      Host: 43.198.73.251
+      Host: 18.163.116.113
     path: /
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇰HK-43.198.91.243-0072 #1'
-  network: ws
-  port: 80
-  server: 43.198.91.243
-  servername: ''
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  uuid: 9f0925ee-2d16-4153-a77e-f6c1c596fd6d
-  ws-opts:
-    headers:
-      Host: 43.198.91.243
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '378,536,537|🇰HK-219.76.13.180-0082 #1'
+  name: '378,536,537|🇰HK-219.76.13.180-0020 #1'
   network: ws
   port: 443
   server: 219.76.13.180
@@ -1618,20 +1593,33 @@ proxies:
     path: /dongtaiwang.com
 - cipher: aes-256-gcm
   country: ' IR'
-  name: '378,435,477,482,537|HK-151.247.44.9-0317 #1'
+  name: '378,435,537|HK-151.247.44.9-0569 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
-  sub_tag: A001-260618
   type: ss
-  udp: true
-- name: '378,489,537|🇰HK-2.26.204.46-0669 #1'
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
+- alterId: 0
+  cipher: auto
+  name: '378,494,536,537|🇰HK-47.86.198.75-0694 #1'
+  network: ws
+  port: 80
+  server: 47.86.198.75
+  servername: ''
   skip-cert-verify: false
-  type: socks5
-  username: socks
+  tls: false
+  type: vmess
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  ws-opts:
+    headers:
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
+- name: '378,536,537|🇰HK-152.175.12.244-0695 #1'
+  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: false
+  sni: www.biliimg.com
+  type: trojan
 - name: '378,489,537,585,586|IR_speednode_0034 #1'
   port: 443
   server: fan.240104.xyz
@@ -1642,7 +1630,7 @@ proxies:
   x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇰HK-20.239.145.115-0864 #1'
+  name: '378,536,537|🇭🇰HK-20.239.145.115-0857 #1'
   network: ws
   port: 443
   server: 20.239.145.115
@@ -1655,7 +1643,7 @@ proxies:
     path: /
 - alterId: 2
   cipher: auto
-  name: '378,536,537|🇰HK-165.154.244.100-0896 #1'
+  name: '378,536,537|🇰HK-165.154.244.100-0889 #1'
   network: ws
   port: 443
   server: 165.154.244.100
@@ -1668,10 +1656,11 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 378,508,509,537,636|🇨🇳 中国 038
+  name: 378,508,509,536,537,636|🇨🇳 中国 038
   network: ws
   port: '80'
   server: c004e6fe-t1i9s0-tm53cm-1ol97.hkt.tcpbbr.net
+  servername: ''
   skip-cert-verify: false
   tls: false
   type: vmess
@@ -1682,10 +1671,11 @@ proxies:
     path: /
 - alterId: 64
   cipher: auto
-  name: 378,508,509,537,636|🇨🇳 中国 044
+  name: 378,508,509,536,537,636|🇨🇳 中国 044
   network: ws
   port: '30002'
   server: 64.120.121.21
+  servername: ''
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -1696,7 +1686,7 @@ proxies:
     path: /path/191019072927
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇰HK-104.208.96.44-1247 #1'
+  name: '378,536,537|🇰HK-104.208.96.44-1240 #1'
   network: ws
   port: 80
   server: 104.208.96.44
@@ -1713,7 +1703,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇰HK-8.210.131.2-1892 #1'
+  name: '378,536,537|🇰HK-8.210.131.2-1885 #1'
   network: http
   port: 31357
   server: 8.210.131.2
@@ -1728,7 +1718,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇰HK-47.242.69.124-1900 #1'
+  name: '378,536,537|🇰HK-47.242.69.124-1893 #1'
   network: http
   port: 54620
   server: 47.242.69.124
@@ -1743,7 +1733,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇰HK-47.243.230.222-1920 #1'
+  name: '378,536,537|🇰HK-47.243.230.222-1913 #1'
   network: http
   port: 35668
   server: 47.243.230.222
@@ -1758,7 +1748,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇰HK-47.243.187.171-1943 #1'
+  name: '378,536,537|🇰HK-47.243.187.171-1936 #1'
   network: http
   port: 60808
   server: 47.243.187.171
@@ -1773,7 +1763,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-47.243.185.128-1950 #1'
+  name: '378,536,537|🇭🇰HK-47.243.185.128-1943 #1'
   network: http
   port: 47365
   server: 47.243.185.128
@@ -1788,7 +1778,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-8.210.15.231-2044 #1'
+  name: '378,536,537|🇭🇰HK-8.210.15.231-2037 #1'
   network: http
   port: 41083
   server: 8.210.15.231
@@ -1803,7 +1793,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇰HK-47.242.26.30-2054 #1'
+  name: '378,536,537|🇰HK-47.242.26.30-2047 #1'
   network: http
   port: 28045
   server: 47.242.26.30
@@ -1814,7 +1804,7 @@ proxies:
   uuid: bb73d6fe-9700-4607-8dc1-eb9f15253e9d
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇰HK-207.46.147.148-2086 #1'
+  name: '378,536,537|🇰HK-207.46.147.148-2079 #1'
   network: ws
   port: 443
   server: fullaccesstohongkongnet.azurewebsites.net
@@ -1833,7 +1823,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇰HK-47.242.65.80-2101 #1'
+  name: '378,536,537|🇰HK-47.242.65.80-2094 #1'
   network: http
   port: 62307
   server: 47.242.65.80
@@ -1848,7 +1838,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇰HK-8.210.236.45-2108 #1'
+  name: '378,536,537|🇰HK-8.210.236.45-2101 #1'
   network: http
   port: 61228
   server: 8.210.236.45
@@ -1857,7 +1847,7 @@ proxies:
   tls: false
   type: vmess
   uuid: 7e0ee5c7-46ff-42f8-ab7c-06d8227da454
-- name: '378,536,537|🇰HK-103.135.103.229-2119 #1'
+- name: '378,536,537|🇰HK-103.135.103.229-2112 #1'
   password: 265f092f-418b-30c9-a479-4800fd44dd19mielink
   port: 443
   server: 103.135.103.229
@@ -1869,7 +1859,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-47.242.1.160-2136 #1'
+  name: '378,536,537|🇭🇰HK-47.242.1.160-2129 #1'
   network: http
   port: 36298
   server: 47.242.1.160
@@ -1884,7 +1874,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-8.210.166.114-2139 #1'
+  name: '378,536,537|🇭🇰HK-8.210.166.114-2132 #1'
   network: http
   port: 48236
   server: 8.210.166.114
@@ -1893,7 +1883,7 @@ proxies:
   tls: false
   type: vmess
   uuid: 9a3ab916-0662-45ae-8844-8efa29365f84
-- name: '378,536,537|🇰HK-43.154.172.79-2183 #1'
+- name: '378,536,537|🇰HK-43.154.172.79-2176 #1'
   password: 0f098bb2-9fad-3cc3-8acf-2a3268c1eb27
   port: 10102
   server: 43.154.172.79
@@ -1905,7 +1895,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-8.210.248.210-2193 #1'
+  name: '378,536,537|🇭🇰HK-8.210.248.210-2186 #1'
   network: http
   port: 54570
   server: 8.210.248.210
@@ -1920,7 +1910,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-47.242.21.177-2195 #1'
+  name: '378,536,537|🇭🇰HK-47.242.21.177-2188 #1'
   network: http
   port: 51007
   server: 47.242.21.177
@@ -1931,7 +1921,7 @@ proxies:
   uuid: 318b3dd1-09cf-4980-81ed-6cf689e5825a
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇰HK-202.64.124.252-2223 #1'
+  name: '378,536,537|🇰HK-202.64.124.252-2216 #1'
   network: ws
   port: 80
   server: 202.64.124.252
@@ -1942,7 +1932,7 @@ proxies:
   uuid: 58d4ad2b-82d5-4847-b88c-889de4d38c19
   ws-opts:
     path: /
-- name: '378,536,537|🇭🇰HK-103.103.245.125-2243 #1'
+- name: '378,536,537|🇭🇰HK-103.103.245.125-2236 #1'
   password: a70b39d1-62ea-4d9e-b681-9c5408352234
   port: 50418
   server: 103.103.245.125
@@ -1954,7 +1944,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇰HK-8.210.20.159-2515 #1'
+  name: '378,536,537|🇰HK-8.210.20.159-2507 #1'
   network: http
   port: 45751
   server: 8.210.20.159
@@ -1969,7 +1959,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇰HK-8.210.153.242-2521 #1'
+  name: '378,536,537|🇰HK-8.210.153.242-2513 #1'
   network: http
   port: 48577
   server: 8.210.153.242
@@ -1984,7 +1974,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-8.210.206.163-2523 #1'
+  name: '378,536,537|🇭🇰HK-8.210.206.163-2515 #1'
   network: http
   port: 45719
   server: 8.210.206.163
@@ -1999,7 +1989,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇰HK-47.242.52.13-2704 #1'
+  name: '378,536,537|🇰HK-47.242.52.13-2696 #1'
   network: http
   port: 31152
   server: 47.242.52.13
@@ -2014,7 +2004,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇰HK-8.210.48.219-2710 #1'
+  name: '378,536,537|🇰HK-8.210.48.219-2702 #1'
   network: http
   port: 26812
   server: 8.210.48.219
@@ -2029,7 +2019,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-47.242.95.19-2801 #1'
+  name: '378,536,537|🇭🇰HK-47.242.95.19-2793 #1'
   network: http
   port: 40988
   server: 47.242.95.19
@@ -2044,7 +2034,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-8.210.70.156-2808 #1'
+  name: '378,536,537|🇭🇰HK-8.210.70.156-2800 #1'
   network: http
   port: 54148
   server: 8.210.70.156
@@ -2054,66 +2044,66 @@ proxies:
   type: vmess
   uuid: 1346261e-3201-4932-bfba-df869ab48116
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇰HK-148.66.56.99-2919 #1'
+  name: '378,537|🇰HK-148.66.56.99-2911 #1'
   password: G!yBwPWH3Vao
   port: 802
   server: 148.66.56.99
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇰HK-148.66.56.99-2924 #1'
+  name: '378,537|🇰HK-148.66.56.99-2916 #1'
   password: G!yBwPWH3Vao
   port: 800
   server: 148.66.56.99
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇭🇰HK-148.66.56.99-2934 #1'
+  name: '378,537|🇭🇰HK-148.66.56.99-2926 #1'
   password: G!yBwPWH3Vao
   port: 804
   server: 148.66.56.99
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇰HK-148.66.56.99-2948 #1'
+  name: '378,537|🇰HK-148.66.56.99-2940 #1'
   password: G!yBwPWH3Vao
   port: 807
   server: 148.66.56.99
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇭🇰HK-148.66.56.99-2956 #1'
+  name: '378,537|🇭🇰HK-148.66.56.99-2948 #2'
   password: G!yBwPWH3Vao
   port: 806
   server: 148.66.56.99
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇭🇰HK-148.66.56.99-2961 #1'
+  name: '378,537|🇭🇰HK-148.66.56.99-2953 #1'
   password: G!yBwPWH3Vao
   port: 808
   server: 148.66.56.99
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇰HK-148.66.56.99-2979 #1'
+  name: '378,537|🇰HK-148.66.56.99-2971 #1'
   password: G!yBwPWH3Vao
   port: 805
   server: 148.66.56.99
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇭🇰HK-148.66.56.99-3063 #1'
+  name: '378,537|🇭🇰HK-148.66.56.99-3055 #1'
   password: G!yBwPWH3Vao
   port: 801
   server: 148.66.56.99
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇰HK-148.66.56.99-3083 #1'
+  name: '378,537|🇰HK-148.66.56.99-3075 #1'
   password: G!yBwPWH3Vao
   port: 810
   server: 148.66.56.99
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇰HK-148.66.56.99-3112 #1'
+  name: '378,537|🇰HK-148.66.56.99-3104 #1'
   password: G!yBwPWH3Vao
   port: 803
   server: 148.66.56.99
   type: ss
-- name: '378,536,537|🇰HK-45.11.104.94-3125 #1'
+- name: '378,536,537|🇰HK-45.11.104.94-3117 #1'
   password: d4e41ff772c7fd45
   port: 3389
   server: 45.11.104.94
@@ -2122,7 +2112,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇭🇰HK-185.14.47.240-3185 #1'
+  name: '378,536,537|🇭🇰HK-185.14.47.240-3177 #1'
   network: ws
   port: 2086
   server: 185.14.47.240
@@ -2135,7 +2125,7 @@ proxies:
     path: /aries
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇰HK-188.116.22.171-3205 #1'
+  name: '378,536,537|🇰HK-188.116.22.171-3197 #1'
   network: ws
   port: 443
   server: 188.116.22.171
@@ -2147,32 +2137,32 @@ proxies:
   ws-opts:
     path: /vmess
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇰HK-148.66.56.99-3213 #1'
+  name: '378,537|🇰HK-148.66.56.99-3205 #1'
   password: G!yBwPWH3Vao
   port: 812
   server: 148.66.56.99
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇰HK-148.66.56.99-3214 #1'
+  name: '378,537|🇰HK-148.66.56.99-3206 #1'
   password: G!yBwPWH3Vao
   port: 811
   server: 148.66.56.99
   type: ss
-- name: '378,536,537|🇰HK-210.0.158.220-3277 #1'
+- name: '378,536,537|🇰HK-210.0.158.220-3269 #1'
   password: 750a29bf-0a40-437f-b120-38de74ae7eaf
   port: 28443
   server: 210.0.158.220
   skip-cert-verify: false
   type: trojan
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇰HK-148.66.56.99-3393 #1'
+  name: '378,537|🇰HK-148.66.56.99-3385 #1'
   password: G!yBwPWH3Vao
   port: 809
   server: 148.66.56.99
   type: ss
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇰HK-188.116.22.171-4211 #1'
+  name: '378,536,537|🇰HK-188.116.22.171-4203 #1'
   network: ws
   port: 80
   server: 188.116.22.171
@@ -2185,7 +2175,7 @@ proxies:
     path: /vmess
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇰HK-112.120.123.64-4283 #1'
+  name: '378,536,537|🇰HK-112.120.123.64-4275 #1'
   network: ws
   port: 8300
   server: hk3.grpc.stream
@@ -2199,14 +2189,14 @@ proxies:
       Host: hk3.grpc.stream
     path: /event
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇭🇰HK-148.66.56.98-4504 #1'
+  name: '378,537|🇭🇰HK-148.66.56.98-4496 #1'
   password: G!yBwPWH3Vao
   port: 805
   server: 148.66.56.98
   type: ss
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇰HK-104.208.117.86-4607 #1'
+  name: '378,536,537|🇰HK-104.208.117.86-4599 #1'
   network: ws
   port: 443
   server: univstar-104-208-117-86.nip.io
@@ -2219,7 +2209,7 @@ proxies:
     headers:
       Host: univstar-104-208-117-86.nip.io
     path: /
-- name: '378,536,537|🇭🇰HK-8.217.195.68-4629 #1'
+- name: '378,536,537|🇭🇰HK-8.217.195.68-4621 #1'
   password: 8A613C3A-E24E-18C2-4B5E-CB104D83C88C
   port: 20015
   server: oss-cn-guangzhou.westdatacloud.xyz
@@ -2227,7 +2217,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇭🇰HK-18.167.121.42-4653 #1'
+  name: '378,536,537|🇭🇰HK-18.167.121.42-4645 #1'
   network: ws
   port: 35781
   server: 18.167.121.42
@@ -2238,14 +2228,14 @@ proxies:
   uuid: d3978bd0-dade-4181-81de-bae3091339f1
   ws-opts:
     path: /hk.wumaojichang.ml
-- name: '378,536,537|🇰HK-20.187.85.198-4725 #1'
+- name: '378,536,537|🇰HK-20.187.85.198-4717 #1'
   password: b26e31e5-eac1-45b0-9069-83830bd69521
   port: 443
   server: 20.187.85.198
   skip-cert-verify: false
   sni: hkt.iamnotagoodman.com
   type: trojan
-- name: '378,536,537|🇰HK-104.208.100.101-4726 #1'
+- name: '378,536,537|🇰HK-104.208.100.101-4718 #1'
   password: ceaea123-1b4b-469b-8358-bcd5f5529305
   port: 443
   server: 104.208.100.101
@@ -2254,7 +2244,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇭🇰HK-20.239.179.251-4926 #1'
+  name: '378,536,537|🇭🇰HK-20.239.179.251-4918 #1'
   network: ws
   port: 50045
   server: 20.239.179.251
@@ -2266,18 +2256,19 @@ proxies:
   ws-opts:
     path: /
 - cipher: chacha20-ietf
-  name: '378,537|🇰HK-103.149.182.79-5225 #1'
-  password: asd123456
-  port: 8388
-  server: 103.149.182.79
-  type: ss
-- cipher: chacha20-ietf
-  country: 🇰HK
-  name: '378,435,537|🇭🇰HK-103.149.182.158-5226 #1'
+  name: '378,537|🇰HK-103.149.182.158-5224 #1'
   password: asd123456
   port: 8388
   server: 103.149.182.158
   type: ss
+- country: 🇬NG
+  name: '378,435,436,537|🇰HK-83.229.121.78-5275 #1'
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  port: 8443
+  server: 83.229.121.78
+  skip-cert-verify: false
+  type: trojan
+  udp: true
 - alterId: 0
   cipher: auto
   name: 378,494,536,537,580|未知 VMESS-1123 | free-nodes
@@ -2295,7 +2286,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇰HK-8.218.140.111-5880 #1'
+  name: '378,536,537|🇰HK-8.218.140.111-5890 #1'
   network: ws
   port: 34193
   server: 8.218.140.111
@@ -2306,42 +2297,42 @@ proxies:
   uuid: 544bf832-7df2-4ce1-aafc-9258a28b7cfb
   ws-opts:
     path: /hk
-- name: '378,536,537|🇰HK-43.198.12.229-7164 #1'
+- name: '378,536,537|🇰HK-43.198.12.229-7174 #1'
   password: ae7cc604-d970-4200-9a9b-eb45087b4fc1
   port: 28443
   server: 43.198.12.229
   skip-cert-verify: false
   sni: mzy.hruqoaw.cn
   type: trojan
-- name: '378,536,537|🇰HK-119.247.119.212-7170 #1'
+- name: '378,536,537|🇰HK-119.247.119.212-7180 #1'
   password: bb5b1337-fa9e-4e00-b8c6-1110e626171d
   port: 443
   server: 119.247.119.212
   skip-cert-verify: false
   sni: sg-01.tiktokcdn.top
   type: trojan
-- name: '378,536,537|🇭🇰HK-219.76.13.181-7171 #1'
+- name: '378,536,537|🇭🇰HK-219.76.13.181-7181 #1'
   password: SyOxpKxC8u5jgNa3DCZ34y3D9CRenFcaABpYATEeqI2RSaXD76zS8YF0Owl3lZ
   port: 443
   server: 219.76.13.181
   skip-cert-verify: false
   sni: arbettp.freetrade.link
   type: trojan
-- name: '378,536,537|🇭🇰HK-219.76.13.180-7172 #1'
+- name: '378,536,537|🇭🇰HK-219.76.13.180-7182 #1'
   password: F3CSSRxD8uljgF73IAn34C3aE9wSqAzZDp5ZOCpxDBRacNYelOYayKTe826Xy0
   port: 443
   server: 219.76.13.180
   skip-cert-verify: false
   sni: stutter.freetrade.link
   type: trojan
-- name: '378,536,537|🇭🇰HK-47.52.101.237-7174 #1'
+- name: '378,536,537|🇭🇰HK-47.52.101.237-7184 #1'
   password: ZRYSly2IRuFlgpZCaep3Ey3DDXqTDczO04aeC8F36OjaYSCABnA573wN8xxK9S
   port: 443
   server: 47.52.101.237
   skip-cert-verify: false
   sni: httah.freetrade.link
   type: trojan
-- name: '378,536,537|🇭🇰HK-219.76.13.175-7177 #1'
+- name: '378,536,537|🇭🇰HK-219.76.13.175-7187 #1'
   password: ZFYOpKqD8uEClpZ2ya83cyCDalwSOYz3F3eCxnBD4eSXNSR5R0aAATj7I3x69g
   port: 443
   server: 219.76.13.175
@@ -2354,7 +2345,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-8.218.83.148-7185 #1'
+  name: '378,536,537|🇭🇰HK-8.218.83.148-7195 #1'
   network: http
   port: 63239
   server: 8.218.83.148
@@ -2369,7 +2360,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇰HK-8.210.234.189-7199 #1'
+  name: '378,536,537|🇰HK-8.210.234.189-7209 #1'
   network: http
   port: 46644
   server: 8.210.234.189
@@ -2384,7 +2375,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇰HK-8.218.73.227-7200 #1'
+  name: '378,536,537|🇰HK-8.218.73.227-7210 #1'
   network: http
   port: 58641
   server: 8.218.73.227
@@ -2399,7 +2390,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-8.218.80.207-7201 #1'
+  name: '378,536,537|🇭🇰HK-8.218.80.207-7211 #1'
   network: http
   port: 58793
   server: 8.218.80.207
@@ -2414,7 +2405,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-8.218.86.250-7202 #1'
+  name: '378,536,537|🇭🇰HK-8.218.86.250-7212 #1'
   network: http
   port: 22362
   server: 8.218.86.250
@@ -2429,7 +2420,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-8.210.34.212-7203 #1'
+  name: '378,536,537|🇭🇰HK-8.210.34.212-7213 #1'
   network: http
   port: 51578
   server: 8.210.34.212
@@ -2444,7 +2435,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-8.210.203.189-7204 #1'
+  name: '378,536,537|🇭🇰HK-8.210.203.189-7214 #1'
   network: http
   port: 37309
   server: 8.210.203.189
@@ -2459,7 +2450,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-8.218.86.226-7205 #1'
+  name: '378,536,537|🇭🇰HK-8.218.86.226-7215 #1'
   network: http
   port: 51616
   server: 8.218.86.226
@@ -2474,7 +2465,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇰HK-8.218.63.184-7208 #1'
+  name: '378,536,537|🇰HK-8.218.63.184-7218 #1'
   network: http
   port: 20113
   server: 8.218.63.184
@@ -2489,7 +2480,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-8.218.85.43-7209 #1'
+  name: '378,536,537|🇭🇰HK-8.218.85.43-7219 #1'
   network: http
   port: 43645
   server: 8.218.85.43
@@ -2504,7 +2495,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-47.242.56.3-7211 #1'
+  name: '378,536,537|🇭🇰HK-47.242.56.3-7221 #1'
   network: http
   port: 37064
   server: 47.242.56.3
@@ -2519,7 +2510,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-47.242.205.255-7214 #1'
+  name: '378,536,537|🇭🇰HK-47.242.205.255-7224 #1'
   network: http
   port: 49935
   server: 47.242.205.255
@@ -2530,7 +2521,7 @@ proxies:
   uuid: 3ffddc7c-80a3-4677-ab9e-30da4190ec6a
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇭🇰HK-47.243.62.222-7216 #1'
+  name: '378,536,537|🇭🇰HK-47.243.62.222-7226 #1'
   network: ws
   port: 443
   server: 47.243.62.222
@@ -2547,7 +2538,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-47.242.61.125-7218 #1'
+  name: '378,536,537|🇭🇰HK-47.242.61.125-7228 #1'
   network: http
   port: 51784
   server: 47.242.61.125
@@ -2562,7 +2553,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-47.242.243.218-7219 #1'
+  name: '378,536,537|🇭🇰HK-47.242.243.218-7229 #1'
   network: http
   port: 48471
   server: 47.242.243.218
@@ -2577,7 +2568,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,536,537|🇭🇰HK-47.243.36.34-7229 #1'
+  name: '378,536,537|🇭🇰HK-47.243.36.34-7239 #1'
   network: http
   port: 55986
   server: 47.243.36.34
@@ -2586,7 +2577,7 @@ proxies:
   tls: false
   type: vmess
   uuid: 87ed289f-cae3-49b4-bbe3-23da298c0e81
-- name: '378,536,537|🇰HK-20.24.192.3-7232 #1'
+- name: '378,536,537|🇰HK-20.24.192.3-7242 #1'
   password: ca2345ba-46e7-3991-b1b7-45d18954caf1
   port: 20712
   server: 20.24.192.3
@@ -2595,7 +2586,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: '378,536,537|HK-218.255.149.45-7701 #1'
+  name: '378,536,537|HK-218.255.149.45-7711 #1'
   network: ws
   port: 80
   server: 218.255.149.45
@@ -2608,7 +2599,7 @@ proxies:
     path: /
 - alterId: 64
   cipher: auto
-  name: '378,536,537|HK-156.225.67.81-8033 #1'
+  name: '378,536,537|HK-156.225.67.81-8043 #1'
   network: ws
   port: 443
   server: 156.225.67.81
@@ -2621,7 +2612,7 @@ proxies:
     path: /path/1689767805929
 - alterId: 64
   cipher: auto
-  name: '378,536,537|🇭🇰HK-156.225.67.240-8034 #1'
+  name: '378,536,537|🇭🇰HK-156.225.67.240-8044 #1'
   network: ws
   port: 443
   server: 156.225.67.240
@@ -2632,13 +2623,23 @@ proxies:
   uuid: 9c026efe-6af0-465f-b8c0-3f58c8c2d4c5
   ws-opts:
     path: /path/1690341237802
-- name: '378,536,537|HK-103.234.53.23-8392 #1'
+- name: '378,536,537|HK-103.234.53.23-8402 #1'
   password: 73658d71-be45-4495-bc3e-e69d36ce73b5
   port: 50014
   server: 103.234.53.23
   skip-cert-verify: false
   sni: telewebion.com
   type: trojan
+- name: '438|🇭🇰HK_4|2.1MB/s | 更多节点: https:/...'
+  obfs: salamander
+  obfs-password: sk5qeik477no18ep
+  password: vhujj2s8lhdqi0i5
+  port: 43474
+  server: 149.104.3.16
+  skip-cert-verify: true
+  sni: 149.104.3.16
+  tls: false
+  type: hysteria2
 - name: '453,580|🇭🇰HK香港丨yoyapai.com #10'
   network: ws
   port: 80
@@ -2808,26 +2809,6 @@ proxies:
   tls: true
   type: trojan
   udp: true
-- name: 453|🇭🇰HK_2|535KB/s|M003-260806 [a8...
-  obfs: salamander
-  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  port: 5010
-  server: 152.32.254.68
-  skip-cert-verify: true
-  sni: 127.0.0.1
-  tls: false
-  type: hysteria2
-- name: 453,496,551|ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍇
-  obfs: salamander
-  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  port: 5010
-  server: 152.32.254.68
-  skip-cert-verify: true
-  sni: 152.32.254.68
-  tls: false
-  type: hysteria2
 - name: 460|香港_香港
   network: ws
   port: 2053
@@ -3520,22 +3501,6 @@ proxies:
   type: vless
   udp: true
   uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
-- cipher: aes-256-gcm
-  name: '477,482|🇰HK_4|535KB/s|A004-260618 [550... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 87.83.171.18
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '477,482|HK_2|575KB/s|A004-260618 [f9a4... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.18
-  sub_tag: A004-260618
-  type: ss
-  udp: true
 - cipher: chacha20-ietf-poly1305
   name: 489|C🟠🇭🇰hos[🔮🧩📺🎵]_dokng.com_c21ae2...
   password: lengyue!
@@ -3572,30 +3537,6 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 489|C🟠🇭🇰hos[🔮🧩🎵🎞️]_dokng.com_d76d5...
-  network: ws
-  port: 16632
-  server: u11ou.xiaoyan.io
-  type: vmess
-  uuid: cd9fca8b-7bc9-4194-8aa3-bdc9366c9329
-  ws-opts:
-    headers:
-      host: 893337652dc54fdffbd025f33133e843.mobgslb.tbcache.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 489|D🔴🇭🇰hos[🔮🧩🎵🎞️]_dokng.com_ec880...
-  network: ws
-  port: 16622
-  server: u11ou.xiaoyan.io
-  type: vmess
-  uuid: cd9fca8b-7bc9-4194-8aa3-bdc9366c9329
-  ws-opts:
-    headers:
-      host: 893337652dc54fdffbd025f33133e843.mobgslb.tbcache.com
-    path: /
-- alterId: 0
-  cipher: auto
   name: 489|D🔴🇭🇰hos[🔮🧩🎵🎞️]_dokng.com_17130...
   network: ws
   port: 16622
@@ -3606,6 +3547,12 @@ proxies:
     headers:
       host: 893337652dc54fdffbd025f33133e843.mobgslb.tbcache.com
     path: /
+- name: 489|D🔴🇭🇰hos[📺]_dokng.com_f050c4a1
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
+  type: socks5
+  username: socks
 - name: 489|D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_bf859...
   password: 'null'
   port: 443
@@ -3614,19 +3561,17 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: 494|🇭🇰 🔥Join+Telegram:@Farah_VPN🟣
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Ylv_LIdjYdspZS6pHdEfNuaS71G49sM0IpzJ4XmhDV4
-    short-id: 3c24a409
-  server: 506b696f-183f-4d4c-b381-06dc945a81ba.c65e104a-80a7-476b-baf1-cf753fec1eb7.byteprivatelink.com
-  servername: tw.archive.ubuntu.com
+- name: 494|🇭🇰 🔥Join+Telegram:@Farah_VPN🟣
+  network: ws
+  port: 48826
+  server: 202.85.53.7
   tls: false
   type: vless
-  uuid: cec542a5-a6c2-44c0-83ca-1da985b659bf
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  ws-opts:
+    headers:
+      Host: 202.85.53.7
+    path: '%2F%3Fed'
 - client-fingerprint: chrome
   name: 507|HK VLESS-20 | free-nodes
   network: tcp
@@ -3833,12 +3778,48 @@ proxies:
     headers:
       Host: gaosir.unfeeling.sbs
     path: '%2FX%40freecodes%2F%3Fed%3D2560'
-- name: 536|🇭🇰HK-152.175.12.244-0628
-  password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
-  port: 55619
-  server: 152.175.12.244
-  sni: www.biliimg.com
-  type: trojan
+- alterId: 0
+  cipher: auto
+  name: 536|🇭🇰HK-43.198.91.243-0072
+  network: ws
+  port: 80
+  server: 43.198.91.243
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 9f0925ee-2d16-4153-a77e-f6c1c596fd6d
+  ws-opts:
+    headers:
+      Host: 43.198.91.243
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 536|🇭🇰HK-43.198.73.251-0040
+  network: ws
+  port: 80
+  server: 43.198.73.251
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 9f0925ee-2d16-4153-a77e-f6c1c596fd6d
+  ws-opts:
+    headers:
+      Host: 43.198.73.251
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 536|🇭🇰HK-43.198.91.243-0039
+  network: ws
+  port: 80
+  server: 43.198.91.243
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 9f0925ee-2d16-4153-a77e-f6c1c596fd6d
+  ws-opts:
+    headers:
+      Host: ''
+    path: /
 - name: '545,546|香港[01] #1'
   password: 4568465a-a435-4569-b3ab-7f606018474f
   port: 158
@@ -3853,20 +3834,18 @@ proxies:
   type: trojan
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '551,556,557|香港2|@ripaojiedian #1'
+  name: 551,566|🇭🇰 香港 | HKG
   network: tcp
   port: 443
   reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  server: 191.223.39.187
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  server: 8.210.92.38
+  servername: www.ebay.com
+  tls: true
   type: vless
   udp: true
-  uuid: 940fe5ca-aabe-476b-8670-1eb50ceb325e
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
 - cipher: chacha20-ietf-poly1305
   name: 556|🇭🇰 香港|@ripaojiedian
   password: '!!str 428873705822'
@@ -3992,35 +3971,21 @@ proxies:
   up: 1000 Mbps
 - alterId: 0
   cipher: auto
-  name: 574|HK2
+  name: 574|HK
   network: ws
   port: 443
-  server: songs-assume-slide-explain.trycloudflare.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  ws-opts:
-    headers:
-      host: songs-assume-slide-explain.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-- alterId: 0
-  cipher: auto
-  name: 574|HK3
-  network: ws
-  port: 443
-  server: qtkdr8jxe3wefxjm.v.3dns.vip
+  server: nycqg19zkwacpm1b.v.3dns.vip
   skip-cert-verify: true
   tls: true
   type: vmess
   uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3
   ws-opts:
     headers:
-      host: qTKDR8jXE3wEFxJM.v.3dns.vip
+      host: NYcQg19zkwaCPM1B.v.3dns.vip
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: 574|HK5
+  name: 574|HK2
   network: ws
   port: 443
   server: 47.76.102.39
@@ -4032,6 +3997,20 @@ proxies:
     headers:
       host: ex1ogt73nzpqkac2.v.3dns.vip
     path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: 574|HK4
+  network: ws
+  port: 443
+  server: songs-assume-slide-explain.trycloudflare.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      host: songs-assume-slide-explain.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
 - alterId: 0
   cipher: auto
   name: 574|HK7
@@ -4153,19 +4132,6 @@ proxies:
       Host: shuma.ccwu.cc
     path: '%2F'
 - client-fingerprint: chrome
-  name: '580,581|🇭🇰_HK_中国香港 #5'
-  network: ws
-  port: 443
-  server: 103.101.0.73
-  servername: shuma.ccwu.cc
-  tls: true
-  type: vless
-  uuid: c18b978e-1c4e-415c-8bea-07942b563a64
-  ws-opts:
-    headers:
-      Host: shuma.ccwu.cc
-    path: '%2F'
-- client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '580|HK香港(mibei77.com 米贝节点分享) #12'
   network: tcp
@@ -4263,19 +4229,6 @@ proxies:
   tls: false
   type: vless
   uuid: 032b96c6-752f-4cff-88d1-fad817b0dad3
-- client-fingerprint: chrome
-  name: '580,581|🇭🇰_HK_中国香港->🇸🇬_SG_新加坡 #2'
-  network: ws
-  port: 443
-  server: 103.143.81.178
-  servername: shuma.ccwu.cc
-  tls: true
-  type: vless
-  uuid: c18b978e-1c4e-415c-8bea-07942b563a64
-  ws-opts:
-    headers:
-      Host: shuma.ccwu.cc
-    path: '%2F'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '580|HK香港(mibei77.com 米贝节点分享) #21'
