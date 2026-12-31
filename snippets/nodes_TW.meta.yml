@@ -51,19 +51,13 @@ proxies:
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0556
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '340,502,514,551,556,557|台湾|@ripaojiedian #4'
-  network: tcp
+  name: '340,502,514|台湾|@ripaojiedian #2'
   port: 443
-  reality-opts:
-    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
-    short-id: 664f6c2dcbea3b3d
   server: 104.192.82.52
   servername: www.apple.com
   skip-cert-verify: true
-  tfo: false
-  tls: false
+  tls: true
   type: vless
-  udp: true
   uuid: f7a7f0a5-b321-4572-9e76-12d733d294fc
 - name: 348|🇹🇼 公益 TW-1
   password: 93ad6904-a3f8-4005-977c-d90663b3d7da
@@ -917,15 +911,17 @@ proxies:
     headers:
       Host: ru.tzccifq.ga
     path: /
-- name: '378,536,537|TW-60.250.80.31-5543 #1'
+- country: CN
+  name: '378,435,436,536,537|TW-60.250.80.31-5543 #1'
   password: 736cd94d-7b94-3e44-8106-3419f64eaf09
   port: 3462
   server: a12.taipeicitygovernment.org.ua
   skip-cert-verify: false
   type: trojan
+  udp: true
 - cipher: aes-256-gcm
-  country: ' US'
-  name: 378,435,477,482,537,538|🇨🇳TW-136.176.200.18-0306 | 118...
+  country: 🇺 US
+  name: 378,435,482,537,538|🇨🇳TW-136.176.200.18-0306 | 118...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 136.176.200.18
@@ -933,8 +929,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  country: 🇺 US
-  name: 378,435,477,482,537,538|🇨🇳TW-136.176.200.9-0301 | 78.4...
+  country: ' US'
+  name: 378,435,482,537,538|🇨🇳TW-136.176.200.9-0301 | 78.4...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 136.176.200.9
@@ -947,6 +943,15 @@ proxies:
   port: 50701
   server: 61.220.130.70
   type: ss
+- country: 🇼TW
+  name: 435,436|🇹🇼TW_273
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
+  udp: true
 - client-fingerprint: chrome
   name: 453|🇹🇼TW臺灣丨yoyapai.com
   network: tcp
@@ -1029,27 +1034,6 @@ proxies:
   type: vless
   udp: true
   uuid: 31a40f42-4ad6-4a32-a760-71102b459584
-- alterId: 0
-  cipher: auto
-  name: 489|D🔴🇹🇼hos[🤖💬🔮🧩]_dokng.com_b58f62...
-  network: ws
-  port: 16616
-  server: u11ou.xiaoyan.io
-  type: vmess
-  uuid: cd9fca8b-7bc9-4194-8aa3-bdc9366c9329
-  ws-opts:
-    headers:
-      host: 893337652dc54fdffbd025f33133e843.mobgslb.tbcache.com
-    path: /
-- name: '489,560,561|TW Moon #1'
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
-  sni: twmoon1-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
 - cipher: aes-256-gcm
   client-fingerprint: chrome
   name: '513,517|15|🇹🇼 台湾|@ripaojiedian #1'
@@ -1136,6 +1120,47 @@ proxies:
   type: trojan
   ws-opts:
     path: '%2Fimages'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '551,556,557|台湾|@ripaojiedian #4'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
+    short-id: 664f6c2dcbea3b3d
+  server: 104.192.82.52
+  servername: www.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 2cccbfc5-d9d6-42e9-9174-ed8854bef1be
+- name: '551,556|🇹🇼 台湾2|@ripaojiedian #1'
+  network: ws
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
+  port: 443
+  server: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  sni: zephyr-tw1.bpca2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: zephyr-tw1.bpca2026.top
+    path: /images
+- name: '551,557|台湾2|@ripaojiedian #1'
+  network: ws
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
+  port: 443
+  server: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  sni: zephyr-tw1.bpca2026.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: zephyr-tw1.bpca2026.top
+    path: '%2Fimages'
 - cipher: chacha20-ietf-poly1305
   name: 558|0| 01 | 1x TW
   password: 035ceef0-c949-4e4e-bcaa-aaaafb9d0549
@@ -1207,6 +1232,15 @@ proxies:
     headers:
       Host: fadawtawd.zhangwei.li
     path: /zh-cn
+- name: '560,561|TW Moon #1'
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: false
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
 - alterId: 0
   cipher: auto
   name: 577|台湾1(GPT等流媒体1.5倍）
