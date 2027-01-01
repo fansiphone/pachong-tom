@@ -41,7 +41,7 @@ proxies:
   uuid: 21629fa5-8a06-4c2c-bdaa-85a6fe5222d5
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '340,502,514|🇹🇼[www.v2nodes.com] vless-TW-1... #2'
+  name: 340|🇹🇼[www.v2nodes.com] vless-TW-1...
   port: 34038
   server: prem-n1.go-cdn.dev
   servername: prem.pythoncdn.com
@@ -51,26 +51,20 @@ proxies:
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0556
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '340,502,514,551,556,557|台湾|@ripaojiedian #4'
-  network: tcp
+  name: '340,502,514|台湾|@ripaojiedian #2'
   port: 443
-  reality-opts:
-    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
-    short-id: 664f6c2dcbea3b3d
   server: 104.192.82.52
   servername: www.apple.com
   skip-cert-verify: true
-  tfo: false
-  tls: false
+  tls: true
   type: vless
-  udp: true
   uuid: 2cccbfc5-d9d6-42e9-9174-ed8854bef1be
-- name: '340,378,502,508,509,514,537,551,556|🇹🇼 台湾2|@ripaojiedian #4'
+- name: '340,378,502,508,509,514,537|TW-36.232.31.73-0611 #1'
   network: ws
   password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
   port: 443
   server: zephyr-tw1.bpca2026.top
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: zephyr-tw1.bpca2026.top
   type: trojan
   udp: true
@@ -78,12 +72,12 @@ proxies:
     headers:
       Host: zephyr-tw1.bpca2026.top
     path: /images
-- name: '340,378,502,514,537,551,557|台湾2|@ripaojiedian #4'
+- name: '340,378,502,514,537|🇼TW-36.232.31.73-0613 #1'
   network: ws
   password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
   port: 443
   server: zephyr-tw1.bpca2026.top
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: zephyr-tw1.bpca2026.top
   type: trojan
   ws-opts:
@@ -929,21 +923,24 @@ proxies:
     headers:
       Host: ru.tzccifq.ga
     path: /
-- name: '378,436,536,537|TW-60.250.80.130-5526 #1'
+- name: '378,536,537|TW-60.250.80.130-5526 #1'
   password: 736cd94d-7b94-3e44-8106-3419f64eaf09
   port: 3462
   server: a12.taipeicitygovernment.org.ua
   skip-cert-verify: false
   type: trojan
-- name: '378,436,537|🇼TW-61.224.109.187-5708 #1'
+- country: 🇼TW
+  name: '378,435,436,537|🇼TW-61.224.109.187-5708 #1'
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
   server: zhilegelian444.bpca2026.top
   skip-cert-verify: false
   sni: zhilegelian444.bpca2026.top
   type: trojan
+  udp: true
 - cipher: aes-256-gcm
-  name: '378,482,537|🇹🇼TW-136.176.200.9-5738 #1'
+  country: 🇸 US
+  name: '378,435,477,482,537|🇹🇼TW-136.176.200.9-5738 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 136.176.200.9
@@ -951,7 +948,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '378,482,537|🇼TW-136.176.200.18-5739 #1'
+  country: 🇺 US
+  name: '378,435,477,482,537|🇼TW-136.176.200.18-5739 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 136.176.200.18
@@ -965,7 +963,7 @@ proxies:
   server: 61.220.130.70
   type: ss
 - client-fingerprint: chrome
-  name: 453|🇹🇼TW臺灣丨yoyapai.com
+  name: '453,456|🇹🇼TW臺灣丨yoyapai.com #1'
   network: tcp
   port: 443
   reality-opts:
@@ -976,6 +974,13 @@ proxies:
   tls: false
   type: vless
   uuid: 31a40f42-4ad6-4a32-a760-71102b459584
+- name: 456|🇹🇼TW_1|644KB/s|A004-260618 [c4...
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  port: 2443
+  server: 151.242.189.247
+  sni: tw2.freeguard.org
+  tls: false
+  type: hysteria2
 - cipher: chacha20-ietf-poly1305
   client-fingerprint: chrome
   name: 465|18|🇹🇼 台湾|@ripaojiedian
@@ -1129,6 +1134,22 @@ proxies:
   server: zephyr-tw1.bpca2026.top
   sni: zephyr-tw1.bpca2026.top
   type: trojan
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '551,556,557|台湾|@ripaojiedian #4'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
+    short-id: 664f6c2dcbea3b3d
+  server: 104.192.82.14
+  servername: www.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: ce230b1c-49bf-4768-a504-bfef48cbf689
 - cipher: chacha20-ietf-poly1305
   name: 558|0| 01 | 1x TW
   password: 035ceef0-c949-4e4e-bcaa-aaaafb9d0549
